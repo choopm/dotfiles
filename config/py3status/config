@@ -250,6 +250,7 @@ pwaudiosink {
         "Rembrandt Radeon High Definition Audio Controller Digital Stereo (HDMI 3)": "Display",
         "Radeon High Definition Audio Controller [Rembrandt/Strix] Digital Stereo (HDMI 3)": "Display",
         "Radeon High Definition Audio Controller Digital Stereo (HDMI 3)": "Display",
+        "Radeon High Definition Audio Controller Digital Stereo (HDMI 3) [LG HDR WQHD]": "Display",
         "Internes Audio Analoges Stereo": "Builtin",
         "Yealink WH64 Analoges Stereo": "Yealink",
         "Bose": "Bose"

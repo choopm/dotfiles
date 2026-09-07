@@ -69,7 +69,7 @@ class Py3status:
     # - is_active: boolean, if the device is currently the default output device
     def _get_state(self):
         state = json.loads(
-            os.popen("pactl -f json list sinks")
+            os.popen("pactl -f json list sinks 2>/dev/null") # stderr redirect: pactl writes 'Invalid ASCII character: 0xffffffc3'
             .read()
         )
         default_sink = (
