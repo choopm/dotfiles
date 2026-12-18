@@ -50,7 +50,7 @@ set $setvolume pactl set-sink-volume @DEFAULT_SINK@
 set $setvolmute pactl set-sink-mute @DEFAULT_SINK@
 set $setmicmute pactl set-source-mute @DEFAULT_SOURCE@
 
-set $dokexec "REL=$(uname -r | sed -E 's/[0-9]+\.[0-9]+\.[0-9]+-?[0-9]*//'); sudo kexec --load /boot/vmlinuz-linux${REL} --initrd /boot/initramfs-linux${REL}.img --reuse-cmdline; sudo systemctl kexec"
+set $dokexec "REL=$(uname -r | sed -E 's/[0-9]+\.[0-9]+\.[0-9]+-?[0-9]*//' | grep -v 'arch1-'); sudo kexec -s --load /boot/vmlinuz-linux${REL} --initrd /boot/initramfs-linux${REL}.img --reuse-cmdline; sudo systemctl kexec"
 
 floating_modifier $mod
 font pango:Liberation Sans 9
@@ -258,6 +258,7 @@ for_window [app_id="flameshot"] border pixel 0, floating enable, fullscreen disa
 
 # vscode
 for_window [app_id="code"] border pixel 1
+for_window [app_id="com.microsoft.VSCode"] border pixel 1
 
 # modes
 set $mode_pass_through pass-through

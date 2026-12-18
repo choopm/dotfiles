@@ -72,5 +72,8 @@
   "workbench.layoutControl.enabled": false,
   "workbench.browser.showInTitleBar": false,
   "workbench.editor.editorActionsLocation": "hidden",
-  "chat.disableAIFeatures": true
+  "chat.disableAIFeatures": true,
+  "yaml.disableSchemaDetection": [],
+  "claudeCode.preferredLocation": "panel",
+  "terminal.integrated.enableMultiLinePasteWarning": "never"
 }
